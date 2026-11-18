@@ -1,0 +1,24 @@
+﻿Update 6.0 "Origins":
+1. Military equipment, tech, and firearms from Season 4 have returned.
+2. Added new addons for Create.
+3. Added Upgrader (server administration does not endorse gambling by any means).
+4. Additional server optimization for improved stability and reduced tick times.
+5. Improved stability of Changed mod.
+6. Transition to a new world.
+
+Update 5.2.1 "Minor update":
+1. Added the Create & MineColonies integration addon for automated resource transfer and logistics.
+2. Replaced default MineColonies pathfinding with the Pathfinding Edition for improved NPC navigation and reduced pathfinding errors.
+3. Added RegionGuard for fine-grained permission control in protected zones.
+4. Additional server optimization for improved stability and reduced tick times.
+5. Fixed an issue where citizens failed to reach workstations in multi-level buildings.
+6. Fixed potential desync issues when interacting with Create contraptions inside colony claims.
+
+Update 5.2 "Return":
+1. The Changed mod has been returned. For hardcore mode, the cure has been removed.
+2. Combat update completed.
+3. Additional server optimization.
+4. Herobrine removed.
+5. Pal Laich removed.
+6. The "dvizhuha" has been replaced with a new version.
+7. Player and mob animations updated.
