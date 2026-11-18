@@ -69,6 +69,14 @@ file = "mods/create-aeronautics-bundled-1.21.1-1.3.2.jar"
 hash = "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e"
 
 [[files]]
+file = "mods/create_aeronautics_transmission_linkage-0.2.9.jar"
+hash = "2b1015c61e66e6e9df0e74e819e2797882b9ca246afc431984858fce95752c41"
+
+[[files]]
+file = "mods/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar"
+hash = "b95dcdd43c859eaf1825f33b2b4c42226187a1e875d368b0b24ed0be1e0fa1b0"
+
+[[files]]
 file = "mods/createaddition-1.7.2.jar"
 hash = "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
 
@@ -210,12 +218,20 @@ file = "mods/structurize-1.0.835-1.21.1-snapshot.jar"
 hash = "3550454615510a141b92b0f78fa39dbf8bef81361ecd2974a431978fd7d181ad"
 
 [[files]]
+file = "mods/superbwarfare-0.8.9.2-hotfix-mc1.21.1-e0c2b27f.jar"
+hash = "f1003f5e6b9d8a6c5e27592aa33df9b88c87b71ff3b5e623f4224222ae140535"
+
+[[files]]
 file = "mods/towntalk-1.2.0.jar"
 hash = "98139f54cc0f6f4be6d7fa8927cd170df8b14545ae04643436dbd48517589eb4"
 
 [[files]]
 file = "mods/tracks-neoforge-1.21.1-1.0.1.jar"
 hash = "b126b2522a129c13ebec6491b8602726bad9a3df201cf906468ba583796125c8"
+
+[[files]]
+file = "mods/upgrader-1.2.1.jar"
+hash = "391056f56d1586f78eef7633e90c1c1e90ea61c868f9d401f2de4f5299778594"
 
 [[files]]
 file = "mods/voicechat-neoforge-1.21.1-2.6.24.jar"
