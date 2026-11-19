@@ -1,4 +1,9 @@
-﻿Update 6.0 "Origins":
+﻿Update 6.1 "Security":
+1. Added anti-cheat.
+2. Created a new server administration system.
+3. Added additional server protection against DDoS and DoS attacks.
+
+Update 6.0 "Origins":
 1. Military equipment, tech, and firearms from Season 4 have returned.
 2. Added new addons for Create.
 3. Added Upgrader (server administration does not endorse gambling by any means).

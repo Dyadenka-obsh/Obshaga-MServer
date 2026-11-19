@@ -49,6 +49,10 @@ file = "mods/cbc_going_ballistic-0.3.1.jar"
 hash = "0c06454df5b7a2e6d1b82e001e761fc997e4efc7c1028f2401b608149132df25"
 
 [[files]]
+file = "mods/client_audit-2.1.0.jar"
+hash = "2368e5a59483aedb2bb9b3e638a0031fd1c45d8f3f449aa0ac8b32ef07320ff8"
+
+[[files]]
 file = "mods/cloth-config-15.0.140-neoforge.jar"
 hash = "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4"
 
