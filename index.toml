@@ -234,10 +234,6 @@ file = "mods/tracks-neoforge-1.21.1-1.0.1.jar"
 hash = "b126b2522a129c13ebec6491b8602726bad9a3df201cf906468ba583796125c8"
 
 [[files]]
-file = "mods/upgrader-1.2.1.jar"
-hash = "391056f56d1586f78eef7633e90c1c1e90ea61c868f9d401f2de4f5299778594"
-
-[[files]]
 file = "mods/voicechat-neoforge-1.21.1-2.6.24.jar"
 hash = "7af3bbc34948cc0f833946fd4b0d2db7ed608f67a12702be4df6f731a4b66290"
 
