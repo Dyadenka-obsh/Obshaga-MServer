@@ -45,8 +45,8 @@ file = "mods/cbc_going_ballistic-0.3.1.jar"
 hash = "0c06454df5b7a2e6d1b82e001e761fc997e4efc7c1028f2401b608149132df25"
 
 [[files]]
-file = "mods/changed-port-0.15.7.2.jar"
-hash = "8e15c6524b09c7af1f903dac610479d6dfa6d30fc5d73725002910b2fec1e1b8"
+file = "mods/changed-port-0.15.7.3.jar"
+hash = "b5b859da37000b20093768ae529547c52716354ff0c6663f4a8963ce5df240b6"
 
 [[files]]
 file = "mods/client_audit-2.1.0.jar"
