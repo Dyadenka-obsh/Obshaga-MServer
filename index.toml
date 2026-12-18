@@ -1,84 +1,44 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/BadOptimizations-2.4.1-1.21.1.jar"
-hash = "22e2467892d3706f43d1cf2aa637785bb8601c20b0098a82ab956e6a8fc4d2ba"
+file = "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar"
+hash = "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa"
 
 [[files]]
-file = "mods/FallingTree-1.21.1-1.21.1.11.jar"
-hash = "70ee147602d2239e7a093e166fdf0c0abcef959d5d457c0f8f3669ef9b483dc4"
-
-[[files]]
-file = "mods/FarmersDelight-1.21.1-1.3.4.jar"
-hash = "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"
+file = "mods/ChangedAddon-m1.21.1-neoforge-2.9.9.jar"
+hash = "70a5a946f8d31b18a1d07d2905c37435aa16ea02ff56190a0ebb8a8dbdbb7c0f"
 
 [[files]]
 file = "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar"
 hash = "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702"
 
 [[files]]
-file = "mods/Jade-1.21.1-NeoForge-15.10.6.jar"
-hash = "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810"
+file = "mods/alltheleaks-1.1.16-1.21.1-neoforge.jar"
+hash = "05dea4e7a7ca3c6e11804adc79cee3534eb3f2ef1ea49bbf9afb839227e3bba5"
 
 [[files]]
-file = "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar"
-hash = "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b"
+file = "mods/changed-port-0.15.8.jar"
+hash = "c9e210c14ef490a7c392588850df3608fcc9dba3ab3b9fa35cd9f18eda42f16c"
 
 [[files]]
-file = "mods/[1.21.1-neoforge]-Siege-Machines-1.33.jar"
-hash = "1ddb59e159834249dc5e94566fc0c7bb74baf369a97c95c3cc9535939544b614"
-
-[[files]]
-file = "mods/architectury-13.0.11-neoforge.jar"
-hash = "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb"
-
-[[files]]
-file = "mods/bettercombat-neoforge-2.4.0+1.21.1.jar"
-hash = "0446e9faa98b764ba010ac31e337d14ac96bbb2fbfeff9b599e1efd510dfde5a"
-
-[[files]]
-file = "mods/blockui-1.0.212-1.21.1-snapshot.jar"
-hash = "b7bab58b5f3d8eb722609005d628a0094d9220eb3b7edf4e0acd4ee9d592dca4"
-
-[[files]]
-file = "mods/cbc_going_ballistic-0.3.1.jar"
-hash = "0c06454df5b7a2e6d1b82e001e761fc997e4efc7c1028f2401b608149132df25"
-
-[[files]]
-file = "mods/changed-port-0.15.7.3.jar"
-hash = "b5b859da37000b20093768ae529547c52716354ff0c6663f4a8963ce5df240b6"
-
-[[files]]
-file = "mods/client_audit-2.1.0.jar"
-hash = "2368e5a59483aedb2bb9b3e638a0031fd1c45d8f3f449aa0ac8b32ef07320ff8"
-
-[[files]]
-file = "mods/cloth-config-15.0.140-neoforge.jar"
-hash = "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4"
-
-[[files]]
-file = "mods/colonypathingedition-1.21.1-1.0.5-fix-7.1.jar"
-hash = "4cd9c171388cfd37e9e85256f998db055df744f439a3c8183523b8de6df52692"
-
-[[files]]
-file = "mods/copycats-3.0.9+mc.1.21.1-neoforge.jar"
-hash = "d1efdd8688af6603dff9425299ac4547ef56a7d5cfee757716ead7853276694e"
+file = "mods/copycats-3.0.11-mc.1.21.1-neoforge.jar"
+hash = "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759"
 
 [[files]]
 file = "mods/create-1.21.1-6.0.10.jar"
 hash = "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
 
 [[files]]
-file = "mods/create-aeronautics-bundled-1.21.1-1.3.2.jar"
-hash = "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e"
+file = "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar"
+hash = "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f"
+
+[[files]]
+file = "mods/create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar"
+hash = "598bb668a67e9e9c7726c410654e01cf1f17203cba8f8b9ae25d493d31129987"
 
 [[files]]
 file = "mods/create_aeronautics_transmission_linkage-0.2.9.jar"
 hash = "2b1015c61e66e6e9df0e74e819e2797882b9ca246afc431984858fce95752c41"
-
-[[files]]
-file = "mods/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar"
-hash = "b95dcdd43c859eaf1825f33b2b4c42226187a1e875d368b0b24ed0be1e0fa1b0"
 
 [[files]]
 file = "mods/createaddition-1.7.2.jar"
@@ -89,108 +49,35 @@ file = "mods/createbigcannons-5.11.7+mc.1.21.1.jar"
 hash = "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca"
 
 [[files]]
-file = "mods/createestrogen-2.0.0+1.21.1.jar"
-hash = "fc46ad25bd0d9c61f799aac6d94c9f5e4ce3960e8de96a48664e9f70534489ac"
+file = "mods/dashpanels-2.1+neoforge1.21.1.jar"
+hash = "2598d248c4820d58c5fb7e19ddf2106960d758b6ff7c419aa4bc57e176b2540b"
 
 [[files]]
-file = "mods/createminecolonies-1.5.jar"
-hash = "53ceed789e4acea9b9dba86b0042703c89514d64136435f6e07b7c9ab4b49e41"
-
-[[files]]
-file = "mods/curios-neoforge-9.5.1+1.21.1.jar"
-hash = "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
-
-[[files]]
-file = "mods/customskinloader.pw.toml"
-hash = "6dc69e48da9a2dadcce285602296efc868b9e429ff3c7cc7a4e99c5dcd10e61a"
-metafile = true
-
-[[files]]
-file = "mods/cynosure-1.0.3-neoforge-1.21.1.jar"
-hash = "d0d4bc6fc301c55485b2b91dff5a33b2ab5df1531c536cb0d4e6a52abcb855c6"
-
-[[files]]
-file = "mods/domum-ornamentum-1.0.236-snapshot-main.jar"
-hash = "fcf875b183f9096b868b527837dfb677e397a11510cec79bdb01c7268b918f27"
-
-[[files]]
-file = "mods/entityculling-neoforge-1.11.3-mc1.21.1.jar"
-hash = "fa73ac70a3766568203b730a1573b4b54d88fb48dff4a33d8c4a80be9b8d17d5"
-
-[[files]]
-file = "mods/epic-fight-21.17.3.1-mc1.21.1-neoforge.jar"
-hash = "8b882554cf10086398340fbdc741819ee72a801a3adce516c7f4768326a39526"
-
-[[files]]
-file = "mods/epic-knights-1.21.1-neoforge-10.17.jar"
-hash = "4ee72a5d58f926f0d34a0c6add8a011b27e3a150f45da3212feeb0c02fcab09b"
-
-[[files]]
-file = "mods/estrogen-6.0.10+1.21.1-neoforge.jar"
-hash = "040c823e001c5a3bebf0d34be0e6305ce2c92b8879c6088b030387d0626d4307"
-
-[[files]]
-file = "mods/etched-5.1.0.jar"
-hash = "be4fa9704e3621acd55e738d7dd4d9bb229c13d4b82482044f8c3cba58e1f516"
+file = "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar"
+hash = "a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4"
 
 [[files]]
 file = "mods/ferritecore-7.0.3-neoforge.jar"
 hash = "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
 
 [[files]]
-file = "mods/ftb-library-neoforge-2101.1.37.jar"
-hash = "624c2d2d1cbadb946d967e17757bd5b2d129d4d3ed71f2da0c70607d04476ac2"
+file = "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar"
+hash = "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
 
 [[files]]
-file = "mods/ftb-ultimine-neoforge-2101.1.15.jar"
-hash = "1393a85ceb6e4794450d5f06043e3a033278e31b86de8e03950d8b87604b2213"
+file = "mods/kotlinforforge-5.13.0-all.jar"
+hash = "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
 
 [[files]]
-file = "mods/geckolib-neoforge-1.21.1-4.9.3.jar"
-hash = "20a1995e4074f387ff549e2c57ea79dd7d41ee83c6afb9dd6a6e840e592d1c47"
+file = "mods/let_it_walk-1.0.0.jar"
+hash = "37c83fa3f8b31148f5822a6719e25e92d27e755ad92aac8866d65b26e3009c61"
 
 [[files]]
-file = "mods/jei-1.21.1-neoforge-19.69.0.456.jar"
-hash = "fa5c05991b793149db702898b2e44b39b9b32db182de6aa7ff5bae66d7e149c6"
+file = "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar"
+hash = "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a"
 
 [[files]]
-file = "mods/kotlinforforge-5.12.0-all.jar"
-hash = "2785a4dd6de5c6c56065fd8eb789c82771bd2ee773c30794c23160a3b2c39139"
-
-[[files]]
-file = "mods/mezz_config-1.21.1-neoforge-0.6.8-standalone.jar"
-hash = "182ad8ad757175b49d573512c8fac624ee526e8138e24b36f677b0f6466e20cb"
-
-[[files]]
-file = "mods/minecolonies-1.1.1403-1.21.1.jar"
-hash = "c8d4373ffc8a76638c8edf2bb6716f9209599032209c48d0d559b787f69a0561"
-
-[[files]]
-file = "mods/modernfix-neoforge-5.27.26+mc1.21.1.jar"
-hash = "09f6842c63d14b3f1707f1f4a6f4602052f237f7efa9be135e41d3d97acf2a13"
-
-[[files]]
-file = "mods/multipiston-1.2.58-1.21.1.jar"
-hash = "7ca26db4648589b7f76694c249d5096c0c0afb7615fe6adf9f638c6c825c15e7"
-
-[[files]]
-file = "mods/mypictureframe-neoforge-1.21.1-1.5.0.jar"
-hash = "0bc9ed3df742d86af05ec28c7c322f2e76a2fa24e92c7bcf537bea0b9b4e0c33"
-
-[[files]]
-file = "mods/player-animation-lib-forge-2.0.4+1.21.1.jar"
-hash = "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92"
-
-[[files]]
-file = "mods/railways-0.3.0-beta.2+neoforge-mc1.21.1.jar"
-hash = "64b74ddad661deae1cfe7e8334cfa3d39bb8ef7b761f83595ba0476c4a9bb1d5"
-
-[[files]]
-file = "mods/regionguard-0.2.0-mc1.21.x.jar"
-hash = "1d6d416831dd4e744e009c7ef7edd98b8d0a275f16a6d29b40a0a5052ddd607d"
-
-[[files]]
-file = "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar"
+file = "mods/ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar"
 hash = "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
 
 [[files]]
@@ -198,49 +85,13 @@ file = "mods/sable-neoforge-1.21.1-2.0.6.jar"
 hash = "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
 
 [[files]]
-file = "mods/simple_radio_station-1.0.1.jar"
-hash = "76c6702b13ae3fb2eea77d796c2c97fbdf06abe56652b5717fb00787e0ff7108"
-
-[[files]]
 file = "mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
 hash = "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
-
-[[files]]
-file = "mods/sophisticatedbackpacks-1.21.1-3.26.13.2214.jar"
-hash = "7247afbc68e7114dd52a64baf692bac114a58d7c1db929d6d50a0bede7abe30f"
-
-[[files]]
-file = "mods/sophisticatedcore-1.21.1-1.5.16.2422.jar"
-hash = "a4ee41bb9299b3d842e75b8d4dcfd499d5f108fd2b976364458dc44e94d3d31e"
-
-[[files]]
-file = "mods/spartan_weaponry_unofficial-1.2.3-1.21.1.jar"
-hash = "84d3ddafb519e2f5e03f2681ff52c30c92c9512181f61a7a7487399a0179888f"
-
-[[files]]
-file = "mods/structurize-1.0.835-1.21.1-snapshot.jar"
-hash = "3550454615510a141b92b0f78fa39dbf8bef81361ecd2974a431978fd7d181ad"
 
 [[files]]
 file = "mods/superbwarfare-0.8.9.2-hotfix-mc1.21.1-e0c2b27f.jar"
 hash = "f1003f5e6b9d8a6c5e27592aa33df9b88c87b71ff3b5e623f4224222ae140535"
 
 [[files]]
-file = "mods/towntalk-1.2.0.jar"
-hash = "98139f54cc0f6f4be6d7fa8927cd170df8b14545ae04643436dbd48517589eb4"
-
-[[files]]
-file = "mods/tracks-neoforge-1.21.1-1.0.1.jar"
-hash = "b126b2522a129c13ebec6491b8602726bad9a3df201cf906468ba583796125c8"
-
-[[files]]
-file = "mods/voicechat-neoforge-1.21.1-2.6.24.jar"
-hash = "7af3bbc34948cc0f833946fd4b0d2db7ed608f67a12702be4df6f731a4b66290"
-
-[[files]]
-file = "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar"
-hash = "d3398221b2262abfe2d394b588122e5b3fd2e4d8c4bf66a5fd357352fcf51b2e"
-
-[[files]]
-file = "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
-hash = "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7"
+file = "mods/voicechat-neoforge-1.21.1-2.6.28.jar"
+hash = "319791595a51cc2d2b228cf7990532e563b364aae6536d8252399538924057ba"
