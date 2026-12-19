@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "CustomSkinLoader/CustomSkinLoader.json"
+hash = "a49f7b043fffded74584a6fed2eecbb9e500c0d820e1c06b2ac5d692100ddbf1"
+
+[[files]]
 file = "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar"
 hash = "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa"
 
@@ -55,6 +59,11 @@ hash = "fc46ad25bd0d9c61f799aac6d94c9f5e4ce3960e8de96a48664e9f70534489ac"
 [[files]]
 file = "mods/curios-neoforge-9.6.1-1.21.1.jar"
 hash = "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b"
+
+[[files]]
+file = "mods/customskinloader.pw.toml"
+hash = "5b08d4d22442cb4ff3b6b6027e8fbf5967d55ddfda249dd94319a0beb267f2f4"
+metafile = true
 
 [[files]]
 file = "mods/cynosure-1.0.7-neoforge-1.21.1.jar"
